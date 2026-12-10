@@ -1,0 +1,5 @@
+*.runs/
+*.cache/
+.Xil/
+*.jou
+*.log
